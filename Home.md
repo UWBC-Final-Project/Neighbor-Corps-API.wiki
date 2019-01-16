@@ -1,4 +1,4 @@
 Welcome to the Neighbor-Corps-API wiki!
 
 
-VALIDATION
+[VALIDATION](https://github.com/UWBC-Final-Project/Neighbor-Corps-API/wiki/VALIDATION)
